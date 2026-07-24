@@ -1,0 +1,42 @@
+[
+  {
+    "id": 3,
+    "customerName": "Amit Verma",
+    "city": "Hyderabad",
+    "moveDate": "2026-08-02",
+    "apartmentStatus": "Pending",
+    "moverStatus": "Pending",
+    "utilityStatus": "Pending",
+    "documentationStatus": "Pending"
+  },
+  {
+    "id": 4,
+    "customerName": "Sneha Reddy",
+    "city": "Chennai",
+    "moveDate": "2026-08-05",
+    "apartmentStatus": "Confirmed",
+    "moverStatus": "Pending",
+    "utilityStatus": "Pending",
+    "documentationStatus": "Pending"
+  },
+  {
+    "id": 5,
+    "customerName": "Mahesh",
+    "city": "Pune",
+    "moveDate": "2026-08-15",
+    "apartmentStatus": "Confirmed",
+    "moverStatus": "Booked",
+    "utilityStatus": "Pending",
+    "documentationStatus": "Pending"
+  },
+  {
+    "id": 6,
+    "customerName": "Adithya Shetty",
+    "city": "Udupi",
+    "moveDate": "2026-07-28",
+    "apartmentStatus": "Confirmed",
+    "moverStatus": "Booked",
+    "utilityStatus": "Completed",
+    "documentationStatus": "Completed"
+  }
+]
